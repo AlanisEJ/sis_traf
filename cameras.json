@@ -1,0 +1,16 @@
+{
+  "cameras": [
+    {
+      "id": "cam_1",
+      "nombre": "Entrada Norte",
+      "rtsp": "rtsp://Admin:admin@10.10.23.143/defaultPrimary?mtu=1440&streamType=m",
+      "resolucion": [1280, 720]
+    },
+    {
+      "id": "cam_2",
+      "nombre": "Prueba Local",
+      "rtsp": "videoplayback.mp4",
+      "resolucion": [1280, 720]
+    }
+  ]
+}
